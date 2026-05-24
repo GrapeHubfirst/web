@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tf" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#d6cfc4"/>
+      <stop offset="40%" stop-color="#c4baa8"/>
+      <stop offset="100%" stop-color="#a89e8c"/>
+    </linearGradient>
+    <linearGradient id="te" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8c8272"/>
+      <stop offset="100%" stop-color="#706656"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 4 L48 2 L54 8 L56 18 L55 42 L52 54 L46 60 L38 62 L18 61 L10 56 L7 46 L6 28 L8 12 Z" fill="url(#tf)" stroke="url(#te)" stroke-width="1.5"/>
+  <path d="M48 2 L50 5 L54 8 L51 6 L48 2Z" fill="#8c8272" opacity="0.5"/>
+  <line x1="16" y1="14" x2="28" y2="14" stroke="#7a6f5e" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="30" y1="14" x2="44" y2="13.5" stroke="#7a6f5e" stroke-width="1" stroke-linecap="round" opacity="0.6"/>
+  <line x1="14" y1="21" x2="24" y2="21.5" stroke="#7a6f5e" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/>
+  <line x1="26" y1="21" x2="36" y2="21" stroke="#7a6f5e" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+  <line x1="38" y1="20.5" x2="48" y2="21" stroke="#7a6f5e" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="15" y1="28" x2="32" y2="28.5" stroke="#7a6f5e" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="34" y1="28" x2="46" y2="28" stroke="#7a6f5e" stroke-width="0.8" stroke-linecap="round" opacity="0.45"/>
+  <line x1="14" y1="35" x2="22" y2="35.5" stroke="#7a6f5e" stroke-width="1" stroke-linecap="round" opacity="0.6"/>
+  <line x1="24" y1="35" x2="40" y2="35" stroke="#7a6f5e" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/>
+  <line x1="42" y1="34.5" x2="49" y2="35" stroke="#7a6f5e" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+  <line x1="16" y1="42" x2="30" y2="42.5" stroke="#7a6f5e" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+  <line x1="32" y1="42" x2="44" y2="42" stroke="#7a6f5e" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
+  <line x1="18" y1="49" x2="28" y2="49.5" stroke="#7a6f5e" stroke-width="0.9" stroke-linecap="round" opacity="0.4"/>
+  <line x1="30" y1="49" x2="38" y2="49" stroke="#7a6f5e" stroke-width="0.7" stroke-linecap="round" opacity="0.3"/>
+  <g transform="translate(50 6)">
+    <path d="M0 -2.5 L0.7 -0.7 L2.5 0 L0.7 0.7 L0 2.5 L-0.7 0.7 L-2.5 0 L-0.7 -0.7 Z" fill="#f59e0b" opacity="0.9"/>
+    <circle cx="0" cy="0" r="0.8" fill="#fbbf24"/>
+  </g>
+</svg>
